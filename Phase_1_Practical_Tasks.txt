@@ -1,0 +1,390 @@
+PHASE 1 — CORE FUNDAMENTALS & ENGINEERING MINDSET 10 Practical
+Assignments | Target: Maximum 60 minutes per task
+
+GOAL Complete each assignment by building the specified output. Do not
+treat these as theory-only lessons. Use HTML/CSS/JavaScript only where
+needed for a simple interface, and use Node.js for command-line/backend
+exercises. For every task: 1. Create a separate folder named task-01,
+task-02, etc. 2. Write the code yourself. 3. Run the project and test
+the required cases. 4. Keep the final code in the task folder. 5. If you
+cannot finish within 60 minutes, write down what remains and continue
+later.
+
+  ------------------------------------------------------------
+=====================================================================================
+
+=====================================================================================
+TASK 01 — JAVASCRIPT FUNDAMENTALS: STUDENT RESULT CALCULATOR Time limit: 60 minutes | Difficulty: Beginner
+PROJECT BRIEF
+
+Create a student result calculator that calculates total marks, percentage, grades, and pass/fail status based on students' subject marks.
+
+WHAT YOU MUST BUILD
+
+Create an array containing at least 5 student objects.
+Each student must contain: id, name, and marks for at least 5 subjects.
+Calculate the total marks of each student.
+Calculate each student's percentage.
+Assign grades based on the following conditions:
+90% or above: Grade A+
+80%–89%: Grade A
+70%–79%: Grade B
+60%–69%: Grade C
+40%–59%: Grade D
+Below 40%: Grade F
+Mark a student PASS if they score at least 35 marks in every subject; otherwise, mark them FAIL.
+Display student details with subject-wise marks, total, percentage, grade, and result.
+Find the student with the highest percentage.
+Calculate the class average percentage.
+Search for a student using their ID.
+TECHNICAL REQUIREMENTS
+
+Use variables and constants.
+Use arrays and objects.
+Use arithmetic operators for calculations.
+Use if-else or switch statements for grade calculation.
+Use loops to process student records.
+Use logical and comparison operators for pass/fail conditions.
+Use functions for calculations.
+Use template literals to display results.
+EXPECTED OUTPUT
+
+A console-based student result report showing subject-wise marks, total marks, percentage, grade, pass/fail status, class average, and topper details.
+
+COMPLETION CHECKLIST
+
+[ ] At least 5 student records are created. [ ] Each student has marks for at least 5 subjects. [ ] Total marks are calculated correctly. [ ] Percentage is calculated correctly. [ ] Grades are assigned correctly. [ ] Pass/fail status is calculated correctly. [ ] Class average is displayed. [ ] Topper is identified correctly. [ ] Student search by ID works.=====================================================================================
+
+  ------------------------------------------------------------
+  TASK 02 — ADVANCED JAVASCRIPT: SHOPPING CART BILL GENERATOR
+  Time limit: 60 minutes Difficulty: Beginner to Intermediate
+
+  PROJECT BRIEF Create a shopping cart program for a small
+  store. It should calculate the bill from a list of products.
+
+  WHAT YOU MUST BUILD 1. Create an array of at least 5 product
+  objects. 2. Each product must contain: id, name, price, and
+  quantity. 3. Calculate each product’s subtotal (price ×
+  quantity). 4. Calculate the cart subtotal. 5. Apply a 10%
+  discount when the subtotal is ₹2,000 or more. 6. Add 5% tax
+  after applying the discount. 7. Print the final bill with
+  product-wise details.
+
+  TECHNICAL REQUIREMENTS - Use objects and arrays. - Use
+  destructuring to read product properties. - Use spread
+  syntax to create an updated cart after changing one
+  product’s quantity. - Use template literals for the bill. -
+  Use ES modules if your environment is already configured for
+  them; otherwise keep the exercise in one JavaScript file.
+
+  EXPECTED OUTPUT A console invoice showing item name, price,
+  quantity, item total, subtotal, discount, tax, and final
+  amount.
+
+  COMPLETION CHECKLIST [ ] At least 5 products appear in the
+  bill. [ ] Discount is applied only when the condition is
+  met. [ ] Tax is calculated on the discounted amount. [ ]
+  Updating a quantity changes the final bill.
+  ------------------------------------------------------------
+
+TASK 03 — ASYNCHRONOUS JAVASCRIPT: ORDER TRACKING SIMULATOR Time limit:
+60 minutes Difficulty: Intermediate
+
+PROJECT BRIEF Build a small order-tracking simulation that imitates a
+real online store.
+
+WHAT YOU MUST BUILD 1. Create an order object with an order ID and
+customer name. 2. Write an asynchronous function that simulates payment
+verification. 3. Write another asynchronous function that simulates
+packing the order. 4. Write another asynchronous function that simulates
+dispatch. 5. Run the steps in the correct sequence. 6. Handle a failed
+payment without continuing to packing or dispatch. 7. Display a clear
+status after each step.
+
+TECHNICAL REQUIREMENTS - Use Promise and async/await. - Use try/catch
+for error handling. - Use setTimeout inside a Promise to simulate a
+delay. - Demonstrate the difference between sequential and parallel
+execution with two independent delivery-estimate checks.
+
+EXPECTED OUTPUT Console messages such as: Order received → Payment
+successful → Packed → Dispatched. For a failed payment, show Payment
+failed and stop the remaining steps.
+
+COMPLETION CHECKLIST [ ] Steps run in the correct order. [ ] Failed
+payment stops the workflow. [ ] Errors are caught and displayed clearly.
+[ ] Independent checks can run in parallel using Promise.all.
+
+
+=====================================================================================
+=====================================================================================
+
+TASK 04 — ARRAY & OBJECT MASTERY: EMPLOYEE DIRECTORY Time limit: 60 minutes | Difficulty: Intermediate
+PROJECT BRIEF
+=====================================================================================
+
+
+Create an employee directory program for a company. It should store employee information and allow users to manage employee records.
+
+WHAT YOU MUST BUILD
+
+Create an array containing at least 5 employee objects.
+Each employee must contain: id, name, age, department, salary, and designation.
+Display all employee details.
+Search for an employee using their ID.
+Filter employees based on their department.
+Calculate the total salary of all employees.
+Calculate the average salary.
+Find the employee with the highest salary.
+Add a new employee.
+Update an existing employee's salary.
+Delete an employee using their ID.
+TECHNICAL REQUIREMENTS
+
+Use arrays and objects.
+Use map() to display employee information.
+Use filter() to filter employees by department.
+Use find() to search for an employee.
+Use reduce() to calculate total and average salaries.
+Use spread syntax to update employee information.
+Use destructuring to access object properties.
+Use template literals to display employee details.
+EXPECTED OUTPUT
+
+A console-based employee directory showing employee details, department-wise employees, search results, total salary, average salary, highest-paid employee, and updated employee records.
+
+COMPLETION CHECKLIST
+
+[ ] At least 5 employee records are created. [ ] Employee details are displayed correctly. [ ] Search by employee ID works. [ ] Department-wise filtering works. [ ] Total and average salaries are calculated. [ ] Highest-paid employee is identified. [ ] Add, update, and delete operations work. [ ] Required array methods are used.
+
+
+
+=====================================================================================
+
+=====================================================================================
+
+  ------------------------------------------------------------
+  TASK 05 — GIT & GITHUB: VERSION-CONTROLLED TASK MANAGER Time
+  limit: 60 minutes Difficulty: Beginner
+
+  PROJECT BRIEF Create a small task-manager project and manage
+  its development using Git. The focus is on practicing a real
+  development workflow.
+
+  WHAT YOU MUST BUILD 1. Create a folder with an index.html,
+  style.css, and script.js. 2. Make a simple task list where a
+  user can add a task and mark it complete. 3. Initialize a
+  Git repository. 4. Create a .gitignore file and exclude
+  unnecessary files such as node_modules and local environment
+  files. 5. Make an initial commit. 6. Create a new branch
+  named feature/task-complete. 7. Add the mark-complete
+  feature on that branch. 8. Commit the change and merge the
+  branch into main. 9. Create a GitHub repository and push the
+  project.
+
+  TECHNICAL REQUIREMENTS - Use git status, git add, git
+  commit, git branch, git switch, git merge, and git push. -
+  Write meaningful commit messages. - Do not upload secrets or
+  environment files.
+
+  EXPECTED OUTPUT A working task-list mini project stored in a
+  GitHub repository with a clear commit history and the
+  feature branch merged into main.
+
+  COMPLETION CHECKLIST [ ] Repository is initialized. [ ] At
+  least 3 meaningful commits exist. [ ] Feature branch was
+  created and merged. [ ] GitHub repository contains the final
+  project. [ ] .gitignore excludes the specified files.
+  ------------------------------------------------------------
+
+TASK 06 — HTTP FUNDAMENTALS: HTTP REQUEST & RESPONSE INSPECTOR Time
+limit: 60 minutes Difficulty: Beginner to Intermediate
+
+PROJECT BRIEF Create a small Node.js server that demonstrates how HTTP
+requests and responses work.
+
+WHAT YOU MUST BUILD 1. Start a local HTTP server. 2. Create a GET /
+route that returns a welcome message. 3. Create a GET /products route
+that returns a JSON array of 3 products. 4. Create a POST /contact route
+that accepts a JSON body and returns a confirmation. 5. Return 404 for
+unknown routes. 6. Use suitable HTTP status codes and response headers.
+7. Test the routes using a browser, Postman, or an equivalent API
+client.
+
+TECHNICAL REQUIREMENTS - Use Node.js HTTP module (not Express for this
+task). - Read and parse the incoming JSON request body. - Set
+Content-Type correctly. - Handle invalid JSON with a 400 response.
+
+EXPECTED OUTPUT A local server where the required routes return the
+correct response body, status code, and headers.
+
+COMPLETION CHECKLIST [ ] GET / returns 200. [ ] GET /products returns
+valid JSON. [ ] POST /contact accepts valid JSON. [ ] Invalid JSON
+returns 400. [ ] Unknown route returns 404.
+
+=====================================================================================
+
+=====================================================================================
+
+  ------------------------------------------------------------
+TASK 07 — REST API ARCHITECTURE: LIBRARY BOOK API Time limit: 60 minutes | Difficulty: Intermediate
+PROJECT BRIEF
+
+Create a REST API for a library management system using Node.js and Express.js. The API should allow users to add, view, update, delete, and search library books.
+
+WHAT YOU MUST BUILD
+
+Create a Node.js project.
+Install and configure Express.js.
+Create a server that runs on a specified port.
+Create an array containing at least 5 book objects.
+Each book must contain: id, title, author, category, publishedYear, and available.
+Create GET /books to retrieve all books.
+Create GET /books/:id to retrieve a specific book.
+Create POST /books to add a new book.
+Create PUT /books/:id to update an existing book.
+Create DELETE /books/:id to delete a book.
+Create GET /books/category/:category to filter books by category.
+Handle invalid IDs, missing fields, and books that do not exist.
+Return appropriate JSON responses and HTTP status codes.
+TECHNICAL REQUIREMENTS
+
+Use Node.js and Express.js.
+Use REST API principles.
+Use GET, POST, PUT, and DELETE methods.
+Use express.json() middleware.
+Use req.params to access route parameters.
+Use req.body to receive book information.
+Use find(), filter(), push(), and splice() to manage book records.
+Use appropriate HTTP status codes:
+200 — Successful request.
+201 — Resource created.
+400 — Invalid request.
+404 — Resource not found.
+500 — Internal server error.
+Use proper error handling.
+Use Postman or Thunder Client to test API endpoints.
+Use ES modules or CommonJS depending on your project configuration.
+EXPECTED OUTPUT
+
+A working Library Book REST API that supports CRUD operations, book searching, category filtering, and proper JSON responses with HTTP status codes.
+
+COMPLETION CHECKLIST
+
+[ ] Node.js and Express.js are configured. [ ] At least 5 book records are created. [ ] GET all books endpoint works. [ ] GET book by ID endpoint works. [ ] POST endpoint adds a new book. [ ] PUT endpoint updates a book. [ ] DELETE endpoint removes a book. [ ] Category filtering works. [ ] Invalid requests return proper error responses. [ ] Correct HTTP status codes are used. [ ] All endpoints are tested using Postman or Thunder Client.
+
+
+
+
+=====================================================================================
+  ------------------------------------------------------------
+  TASK 08 — JSON & DATA HANDLING: STUDENT DATA IMPORT/EXPORT
+  Time limit: 60 minutes Difficulty: Beginner to Intermediate
+
+  PROJECT BRIEF Create a program that stores student records
+  as JSON, reads the data, updates it, and exports a summary.
+
+  WHAT YOU MUST BUILD 1. Create a students.json file with at
+  least 5 student records. 2. Each record must include id,
+  name, email, course, and marks. 3. Read the JSON file in
+  Node.js. 4. Parse the JSON into JavaScript data. 5. Add a
+  new student record. 6. Update one student’s course. 7. Find
+  a student by ID. 8. Calculate and print the class average
+  marks. 9. Save the updated data back to a JSON file.
+
+  TECHNICAL REQUIREMENTS - Use JSON.stringify and JSON.parse
+  where appropriate. - Use Node.js file-system methods. -
+  Handle a missing or invalid JSON file without crashing. -
+  Keep the JSON file valid and properly formatted.
+
+  EXPECTED OUTPUT An updated students.json file and a console
+  summary showing the student count and average marks.
+
+  COMPLETION CHECKLIST [ ] At least 5 records are present. [ ]
+  Data can be read and parsed. [ ] Add, update, and search
+  operations work. [ ] Updated data is saved to disk. [ ]
+  Invalid JSON is handled with a clear error message.
+  ------------------------------------------------------------
+
+TASK 09 — SOFTWARE ARCHITECTURE: MINI CONTACT MANAGEMENT APP Time limit:
+60 minutes Difficulty: Intermediate
+
+PROJECT BRIEF Refactor a small contact-management program into separate
+files so that each file has one clear responsibility.
+
+WHAT YOU MUST BUILD 1. Create a Node.js project that can add, list,
+find, and delete contacts. 2. Create separate files for: - app.js —
+application entry point - contactController.js — handles requested
+operations - contactService.js — contains contact-related business
+logic - contactRepository.js — reads and writes contact data -
+contacts.json — stores contact records 3. Add at least 5 sample
+contacts. 4. Validate that name and email are present before saving. 5.
+Display a useful message when a contact is not found.
+
+TECHNICAL REQUIREMENTS - Use CommonJS or ES modules consistently. - Keep
+file responsibilities separate. - Do not put all logic in app.js. -
+Avoid duplicating the same validation logic.
+
+EXPECTED OUTPUT A working command-line contact manager with separate
+modules and persistent JSON storage.
+
+COMPLETION CHECKLIST [ ] Contacts can be added, listed, found, and
+deleted. [ ] Data persists after restarting the program. [ ] Each file
+has a clear responsibility. [ ] Invalid contact data is rejected. [ ]
+Missing contacts produce a useful message.
+
+  ------------------------------------------------------------
+  TASK 10 — SYSTEM DESIGN BASICS: ONLINE COURSE PLATFORM
+  BLUEPRINT Time limit: 60 minutes Difficulty: Intermediate
+
+  PROJECT BRIEF Prepare a basic system-design blueprint for an
+  online course platform. This task is about planning the
+  system before writing application code.
+
+  WHAT YOU MUST CREATE 1. Draw a simple architecture diagram
+  containing: - Student - Admin - Frontend - Backend API -
+  Database - File/video storage 2. Define the main features: -
+  Student registration and login - Browse courses - Enroll in
+  a course - View lessons - Admin creates and manages courses
+  3. Design the database collections/tables: - Users -
+  Courses - Lessons - Enrollments 4. Write at least 5 API
+  endpoint examples with HTTP methods. 5. Describe what
+  happens when a student logs in and enrolls in a course. 6.
+  Identify 3 possible errors or failure cases and explain how
+  the system should respond.
+
+  TECHNICAL REQUIREMENTS - Show how frontend, backend,
+  database, and storage communicate. - Include important
+  fields for each collection/table. - Show the relationship
+  between users, courses, lessons, and enrollments. - Keep the
+  design understandable and consistent.
+
+  EXPECTED OUTPUT A one-page system-design document containing
+  an architecture diagram, feature list, data model, API list,
+  and login/enrollment flow.
+
+  COMPLETION CHECKLIST [ ] Architecture diagram is included. [
+  ] All 4 data collections/tables are described. [ ] At least
+  5 API endpoints are listed. [ ] Login and enrollment flows
+  are explained. [ ] At least 3 failure cases and responses
+  are documented.
+  ------------------------------------------------------------
+
+PHASE 1 FINAL REVIEW — MINI INTEGRATION CHALLENGE Suggested extra
+practice; not counted as one of the 10 tasks. Time limit: 60 minutes
+
+Build a small command-line Student Management System using the concepts
+from this phase.
+
+REQUIRED FEATURES - Add a student. - List all students. - Find a student
+by ID. - Update a student’s marks. - Delete a student. - Calculate the
+class average. - Save records in a JSON file. - Organize the code into
+separate modules. - Use Git and make at least 2 commits.
+
+FINAL SUBMISSION Your Phase 1 folder should contain: - task-01 through
+task-10 folders - Source code for each completed task - README.md
+explaining how to run each project - Screenshots or sample console
+output where useful - GitHub repository link (if you pushed the work)
+
+IMPORTANT RULE Do not just copy code from tutorials or AI. First attempt
+the task yourself. Use documentation or hints when stuck, then explain
+in your own words how your solution works.

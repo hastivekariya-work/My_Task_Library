@@ -1,0 +1,79 @@
+[
+  {
+    "id": 101,
+    "name": "Aarav Patel",
+    "email": "aarav.patel@example.com",
+    "course": "BCA",
+    "marks": 85
+  },
+  {
+    "id": 102,
+    "name": "Priya Sharma",
+    "email": "priya.sharma@example.com",
+    "course": "BBA",
+    "marks": 92
+  },
+  {
+    "id": 103,
+    "name": "Rahul Mehta",
+    "email": "rahul.mehta@example.com",
+    "course": "BSc IT",
+    "marks": 78
+  },
+  {
+    "id": 104,
+    "name": "Neha Shah",
+    "email": "neha.shah@example.com",
+    "course": "BCA",
+    "marks": 88
+  },
+  {
+    "id": 105,
+    "name": "Rohan Verma",
+    "email": "rohan.verma@example.com",
+    "course": "MCA",
+    "marks": 76
+  },
+  {
+    "id": 106,
+    "name": "Ananya Desai",
+    "email": "ananya.desai@example.com",
+    "course": "BBA",
+    "marks": 95
+  },
+  {
+    "id": 107,
+    "name": "Karan Joshi",
+    "email": "karan.joshi@example.com",
+    "course": "MSC IT",
+    "marks": 81
+  },
+  {
+    "id": 108,
+    "name": "Sneha Gupta",
+    "email": "sneha.gupta@example.com",
+    "course": "BCA",
+    "marks": 89
+  },
+  {
+    "id": 109,
+    "name": "Arjun Singh",
+    "email": "arjun.singh@example.com",
+    "course": "MCA",
+    "marks": 73
+  },
+  {
+    "id": 110,
+    "name": "Isha Trivedi",
+    "email": "isha.trivedi@example.com",
+    "course": "BBA",
+    "marks": 91
+  },
+  {
+    "id": 111,
+    "name": "Dev Patel",
+    "email": "dev.patel@example.com",
+    "course": "BCA",
+    "marks": 87
+  }
+]

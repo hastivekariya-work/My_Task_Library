@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Rahul Sharma",
+    "email": "rahul@gmail.com"
+  },
+  {
+    "id": 2,
+    "name": "Priya Patel",
+    "email": "priya@gmail.com"
+  },
+  {
+    "id": 3,
+    "name": "Amit Verma",
+    "email": "amit@gmail.com"
+  },
+  {
+    "id": 4,
+    "name": "Neha Singh",
+    "email": "neha@gmail.com"
+  },
+  {
+    "id": 5,
+    "name": "Karan Mehta",
+    "email": "karan@gmail.com"
+  },
+  {
+    "id": 7,
+    "name": "Vijay",
+    "email": "vijay12@gmail.com"
+  },
+  {
+    "id": 8,
+    "name": "jay",
+    "email": "jay12@gmail.com"
+  }
+]
