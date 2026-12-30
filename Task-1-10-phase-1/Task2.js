@@ -1,58 +1,58 @@
-let products = [
-  {
-    id: 1,
-    name: "T-shirt",
-    price: 1999,
-    quantity: 1,
-  },
-  {
-    id: 2,
-    name: "shirt",
-    price: 1499,
-    quantity: 2,
-  },
-  {
-    id: 3,
-    name: "Hoodie",
-    price: 2999,
-    quantity: 1,
-  },
-  {
-    id: 4,
-    name: "Pair",
-    price: 1799,
-    quantity: 3,
-  },
-  {
-    id: 5,
-    name: "Jeans",
-    price: 4999,
-    quantity: 3,
-  },
-];
+// let products = [
+//   {
+//     id: 1,
+//     name: "T-shirt",
+//     price: 1999,
+//     quantity: 1,
+//   },
+//   {
+//     id: 2,
+//     name: "shirt",
+//     price: 1499,
+//     quantity: 2,
+//   },
+//   {
+//     id: 3,
+//     name: "Hoodie",
+//     price: 2999,
+//     quantity: 1,
+//   },
+//   {
+//     id: 4,
+//     name: "Pair",
+//     price: 1799,
+//     quantity: 3,
+//   },
+//   {
+//     id: 5,
+//     name: "Jeans",
+//     price: 4999,
+//     quantity: 3,
+//   },
+// ];
 
-let total = 0;
-products.map((product) => {
+// let total = 0;
+// products.map((product) => {
     
-  product.subtotal = product.price * product.quantity;
-  total += product.subtotal;
-  console.log(product);
-});
+//   product.subtotal = product.price * product.quantity;
+//   total += product.subtotal;
+//   console.log(product);
+// });
 
-console.log("Total : ", total);
+// console.log("Total : ", total);
 
-if (total > 2000) {
-  let Discount = total * 0.1;
-  console.log("10% Discount : -", Discount);
-  total -= Discount;
-  console.log("Total : ", total);
-}
+// if (total > 2000) {
+//   let Discount = total * 0.1;
+//   console.log("10% Discount : -", Discount);
+//   total -= Discount;
+//   console.log("Total : ", total);
+// }
 
-let tax = total * 0.05;
-total += tax;
+// let tax = total * 0.05;
+// total += tax;
 
-console.log("5% Tax : +", tax);
-console.log("Final Total : ", total);
+// console.log("5% Tax : +", tax);
+// console.log("Final Total : ", total);
 
 
 
